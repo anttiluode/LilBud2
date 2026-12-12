@@ -1,0 +1,217 @@
+{
+  "lanes": [
+    "REFLEX",
+    "QWEN SAYS",
+    "QWEN IMAGINES",
+    "RELAY OFF"
+  ],
+  "totals": [
+    762,
+    -346,
+    -390,
+    -390
+  ],
+  "wins": [
+    5,
+    0,
+    0,
+    0
+  ],
+  "rooms": [
+    {
+      "match": 0,
+      "room": "Fruit Fork",
+      "lanes": [
+        {
+          "lane": "REFLEX",
+          "score": 142,
+          "win": true,
+          "steps": 9,
+          "good": 0,
+          "picks": 0
+        },
+        {
+          "lane": "QWEN SAYS",
+          "score": -50,
+          "win": false,
+          "steps": 30,
+          "good": 0,
+          "picks": 0
+        },
+        {
+          "lane": "QWEN IMAGINES",
+          "score": -50,
+          "win": false,
+          "steps": 30,
+          "good": 0,
+          "picks": 0
+        },
+        {
+          "lane": "RELAY OFF",
+          "score": -50,
+          "win": false,
+          "steps": 30,
+          "good": 0,
+          "picks": 0
+        }
+      ],
+      "split": null
+    },
+    {
+      "match": 0,
+      "room": "Glass Gap",
+      "lanes": [
+        {
+          "lane": "REFLEX",
+          "score": 150,
+          "win": true,
+          "steps": 15,
+          "good": 0,
+          "picks": 0
+        },
+        {
+          "lane": "QWEN SAYS",
+          "score": -66,
+          "win": false,
+          "steps": 40,
+          "good": 0,
+          "picks": 0
+        },
+        {
+          "lane": "QWEN IMAGINES",
+          "score": -74,
+          "win": false,
+          "steps": 40,
+          "good": 0,
+          "picks": 0
+        },
+        {
+          "lane": "RELAY OFF",
+          "score": -74,
+          "win": false,
+          "steps": 40,
+          "good": 0,
+          "picks": 0
+        }
+      ],
+      "split": null
+    },
+    {
+      "match": 0,
+      "room": "Key Hunt",
+      "lanes": [
+        {
+          "lane": "REFLEX",
+          "score": 188,
+          "win": true,
+          "steps": 16,
+          "good": 0,
+          "picks": 0
+        },
+        {
+          "lane": "QWEN SAYS",
+          "score": -80,
+          "win": false,
+          "steps": 45,
+          "good": 0,
+          "picks": 0
+        },
+        {
+          "lane": "QWEN IMAGINES",
+          "score": -80,
+          "win": false,
+          "steps": 45,
+          "good": 0,
+          "picks": 0
+        },
+        {
+          "lane": "RELAY OFF",
+          "score": -80,
+          "win": false,
+          "steps": 45,
+          "good": 0,
+          "picks": 0
+        }
+      ],
+      "split": null
+    },
+    {
+      "match": 0,
+      "room": "U-Turn",
+      "lanes": [
+        {
+          "lane": "REFLEX",
+          "score": 152,
+          "win": true,
+          "steps": 14,
+          "good": 0,
+          "picks": 0
+        },
+        {
+          "lane": "QWEN SAYS",
+          "score": -38,
+          "win": false,
+          "steps": 40,
+          "good": 0,
+          "picks": 0
+        },
+        {
+          "lane": "QWEN IMAGINES",
+          "score": -74,
+          "win": false,
+          "steps": 40,
+          "good": 0,
+          "picks": 0
+        },
+        {
+          "lane": "RELAY OFF",
+          "score": -74,
+          "win": false,
+          "steps": 40,
+          "good": 0,
+          "picks": 0
+        }
+      ],
+      "split": null
+    },
+    {
+      "match": 0,
+      "room": "Reversal Meadow",
+      "lanes": [
+        {
+          "lane": "REFLEX",
+          "score": 130,
+          "win": true,
+          "steps": 60,
+          "good": 6,
+          "picks": 8
+        },
+        {
+          "lane": "QWEN SAYS",
+          "score": -112,
+          "win": false,
+          "steps": 60,
+          "good": 0,
+          "picks": 0
+        },
+        {
+          "lane": "QWEN IMAGINES",
+          "score": -112,
+          "win": false,
+          "steps": 60,
+          "good": 0,
+          "picks": 0
+        },
+        {
+          "lane": "RELAY OFF",
+          "score": -112,
+          "win": false,
+          "steps": 60,
+          "good": 0,
+          "picks": 0
+        }
+      ],
+      "split": null
+    }
+  ]
+}

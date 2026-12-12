@@ -1,0 +1,1393 @@
+{
+ "what": "LilBud School: frozen Qwen3-1.7B creatures, every control method graded on the same held-out rooms",
+ "config": {
+  "quick": false,
+  "exam_seeds": [
+   500,
+   501,
+   502,
+   503,
+   504,
+   505
+  ],
+  "episodes_per_seed": 2,
+  "exam_rooms_per_class": 60,
+  "probe_layers": [
+   6,
+   10,
+   14,
+   18,
+   22
+  ],
+  "train_seeds": [
+   1000,
+   1001,
+   1002,
+   1003,
+   1004,
+   1005,
+   1006,
+   1007,
+   1008,
+   1009,
+   1010,
+   1011
+  ],
+  "dagger_seeds": [
+   [
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007
+   ],
+   [
+    2100,
+    2101,
+    2102,
+    2103,
+    2104,
+    2105,
+    2106,
+    2107
+   ]
+  ],
+  "model": {
+   "name": "Qwen/Qwen3-1.7B",
+   "device": "cuda:0",
+   "dtype": "torch.bfloat16"
+  },
+  "relay_heads": [
+   [
+    18,
+    12
+   ],
+   [
+    17,
+    6
+   ],
+   [
+    15,
+    8
+   ],
+   [
+    10,
+    6
+   ],
+   [
+    24,
+    2
+   ],
+   [
+    14,
+    4
+   ],
+   [
+    16,
+    5
+   ],
+   [
+    19,
+    6
+   ]
+  ]
+ },
+ "training": {
+  "scenes": 3922,
+  "teacher_move_share": {
+   "forward": 0.706,
+   "left": 0.178,
+   "right": 0.116,
+   "wait": 0.0
+  },
+  "train_accuracy": {
+   "text_probe": 0.835,
+   "qwen_probe_L6": 0.698,
+   "qwen_probe_L10": 0.819,
+   "qwen_probe_L14": 0.815,
+   "qwen_probe_L18": 0.81,
+   "qwen_probe_L22": 0.831
+  },
+  "say_mean_scores": {
+   "forward": 47.823,
+   "left": 27.963,
+   "right": 24.991,
+   "wait": 29.529
+  }
+ },
+ "exam_teacher_agreement": {
+  "text_probe": 0.85,
+  "n": 686,
+  "qwen_probe_L6": 0.745,
+  "qwen_probe_L10": 0.845,
+  "qwen_probe_L14": 0.829,
+  "qwen_probe_L18": 0.805,
+  "qwen_probe_L22": 0.835,
+  "qwen_say": 0.825,
+  "qwen_say_centered": 0.334,
+  "majority_move_baseline": 0.825
+ },
+ "classes": {
+  "map_reflex": {
+   "rooms": {
+    "Fruit Fork": {
+     "episodes": 12,
+     "wins": 12,
+     "win_rate": 1.0,
+     "mean_score": 142.0,
+     "mean_moves": 9.0,
+     "bumps_per_episode": 0.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 0.889,
+      "left": 0.065,
+      "right": 0.046,
+      "wait": 0.0
+     },
+     "move_entropy_bits": 0.612
+    },
+    "Glass Gap": {
+     "episodes": 12,
+     "wins": 12,
+     "win_rate": 1.0,
+     "mean_score": 150.0,
+     "mean_moves": 15.0,
+     "bumps_per_episode": 0.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 0.8,
+      "left": 0.094,
+      "right": 0.106,
+      "wait": 0.0
+     },
+     "move_entropy_bits": 0.921
+    },
+    "Key Hunt": {
+     "episodes": 12,
+     "wins": 12,
+     "win_rate": 1.0,
+     "mean_score": 188.0,
+     "mean_moves": 16.0,
+     "bumps_per_episode": 0.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 0.75,
+      "left": 0.198,
+      "right": 0.052,
+      "wait": 0.0
+     },
+     "move_entropy_bits": 0.996
+    },
+    "U-Turn": {
+     "episodes": 12,
+     "wins": 12,
+     "win_rate": 1.0,
+     "mean_score": 151.3,
+     "mean_moves": 14.3,
+     "bumps_per_episode": 0.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 0.721,
+      "left": 0.116,
+      "right": 0.163,
+      "wait": 0.0
+     },
+     "move_entropy_bits": 1.128
+    },
+    "Reversal Meadow": {
+     "episodes": 12,
+     "wins": 12,
+     "win_rate": 1.0,
+     "mean_score": 109.6,
+     "mean_moves": 60.0,
+     "bumps_per_episode": 0.0,
+     "good_mushrooms": 65,
+     "move_share": {
+      "forward": 0.867,
+      "left": 0.061,
+      "right": 0.072,
+      "wait": 0.0
+     },
+     "move_entropy_bits": 0.699
+    }
+   },
+   "overall": {
+    "win_rate": 1.0,
+    "mean_score": 148.2,
+    "bumps_per_episode": 0.0
+   },
+   "seconds": 0.1
+  },
+  "eyes_reflex": {
+   "rooms": {
+    "Fruit Fork": {
+     "episodes": 12,
+     "wins": 12,
+     "win_rate": 1.0,
+     "mean_score": 142.0,
+     "mean_moves": 9.0,
+     "bumps_per_episode": 0.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 0.889,
+      "left": 0.065,
+      "right": 0.046,
+      "wait": 0.0
+     },
+     "move_entropy_bits": 0.612
+    },
+    "Glass Gap": {
+     "episodes": 12,
+     "wins": 8,
+     "win_rate": 0.667,
+     "mean_score": 84.0,
+     "mean_moves": 31.3,
+     "bumps_per_episode": 0.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 0.798,
+      "left": 0.117,
+      "right": 0.085,
+      "wait": 0.0
+     },
+     "move_entropy_bits": 0.925
+    },
+    "Key Hunt": {
+     "episodes": 12,
+     "wins": 12,
+     "win_rate": 1.0,
+     "mean_score": 187.3,
+     "mean_moves": 16.3,
+     "bumps_per_episode": 0.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 0.735,
+      "left": 0.163,
+      "right": 0.102,
+      "wait": 0.0
+     },
+     "move_entropy_bits": 1.09
+    },
+    "U-Turn": {
+     "episodes": 12,
+     "wins": 8,
+     "win_rate": 0.667,
+     "mean_score": 84.2,
+     "mean_moves": 31.2,
+     "bumps_per_episode": 0.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 0.787,
+      "left": 0.12,
+      "right": 0.093,
+      "wait": 0.0
+     },
+     "move_entropy_bits": 0.959
+    },
+    "Reversal Meadow": {
+     "episodes": 12,
+     "wins": 12,
+     "win_rate": 1.0,
+     "mean_score": 109.6,
+     "mean_moves": 60.0,
+     "bumps_per_episode": 0.0,
+     "good_mushrooms": 65,
+     "move_share": {
+      "forward": 0.867,
+      "left": 0.061,
+      "right": 0.072,
+      "wait": 0.0
+     },
+     "move_entropy_bits": 0.699
+    }
+   },
+   "overall": {
+    "win_rate": 0.867,
+    "mean_score": 121.4,
+    "bumps_per_episode": 0.0
+   },
+   "seconds": 0.0
+  },
+  "random": {
+   "rooms": {
+    "Fruit Fork": {
+     "episodes": 12,
+     "wins": 0,
+     "win_rate": 0.0,
+     "mean_score": -8.3,
+     "mean_moves": 30.0,
+     "bumps_per_episode": 4.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 0.231,
+      "left": 0.242,
+      "right": 0.278,
+      "wait": 0.25
+     },
+     "move_entropy_bits": 1.997
+    },
+    "Glass Gap": {
+     "episodes": 12,
+     "wins": 0,
+     "win_rate": 0.0,
+     "mean_score": -7.0,
+     "mean_moves": 40.0,
+     "bumps_per_episode": 3.42,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 0.263,
+      "left": 0.242,
+      "right": 0.275,
+      "wait": 0.221
+     },
+     "move_entropy_bits": 1.995
+    },
+    "Key Hunt": {
+     "episodes": 12,
+     "wins": 0,
+     "win_rate": 0.0,
+     "mean_score": -15.8,
+     "mean_moves": 45.0,
+     "bumps_per_episode": 7.83,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 0.278,
+      "left": 0.25,
+      "right": 0.256,
+      "wait": 0.217
+     },
+     "move_entropy_bits": 1.994
+    },
+    "U-Turn": {
+     "episodes": 12,
+     "wins": 0,
+     "win_rate": 0.0,
+     "mean_score": -5.8,
+     "mean_moves": 40.0,
+     "bumps_per_episode": 2.92,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 0.258,
+      "left": 0.248,
+      "right": 0.258,
+      "wait": 0.235
+     },
+     "move_entropy_bits": 1.999
+    },
+    "Reversal Meadow": {
+     "episodes": 12,
+     "wins": 0,
+     "win_rate": 0.0,
+     "mean_score": -9.0,
+     "mean_moves": 60.0,
+     "bumps_per_episode": 4.5,
+     "good_mushrooms": 0,
+     "move_share": {
+      "forward": 0.224,
+      "left": 0.253,
+      "right": 0.251,
+      "wait": 0.272
+     },
+     "move_entropy_bits": 1.997
+    }
+   },
+   "overall": {
+    "win_rate": 0.0,
+    "mean_score": -9.2,
+    "bumps_per_episode": 4.53
+   },
+   "seconds": 0.0
+  },
+  "text_probe": {
+   "rooms": {
+    "Fruit Fork": {
+     "episodes": 12,
+     "wins": 12,
+     "win_rate": 1.0,
+     "mean_score": 142.0,
+     "mean_moves": 9.0,
+     "bumps_per_episode": 0.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 0.889,
+      "left": 0.065,
+      "right": 0.046,
+      "wait": 0.0
+     },
+     "move_entropy_bits": 0.612
+    },
+    "Glass Gap": {
+     "episodes": 12,
+     "wins": 0,
+     "win_rate": 0.0,
+     "mean_score": 0.0,
+     "mean_moves": 40.0,
+     "bumps_per_episode": 0.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 0.075,
+      "left": 0.45,
+      "right": 0.475,
+      "wait": 0.0
+     },
+     "move_entropy_bits": 1.309
+    },
+    "Key Hunt": {
+     "episodes": 12,
+     "wins": 12,
+     "win_rate": 1.0,
+     "mean_score": 188.0,
+     "mean_moves": 16.0,
+     "bumps_per_episode": 0.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 0.75,
+      "left": 0.198,
+      "right": 0.052,
+      "wait": 0.0
+     },
+     "move_entropy_bits": 0.996
+    },
+    "U-Turn": {
+     "episodes": 12,
+     "wins": 0,
+     "win_rate": 0.0,
+     "mean_score": 0.0,
+     "mean_moves": 40.0,
+     "bumps_per_episode": 0.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 0.075,
+      "left": 0.458,
+      "right": 0.467,
+      "wait": 0.0
+     },
+     "move_entropy_bits": 1.309
+    },
+    "Reversal Meadow": {
+     "episodes": 12,
+     "wins": 4,
+     "win_rate": 0.333,
+     "mean_score": 0.0,
+     "mean_moves": 60.0,
+     "bumps_per_episode": 0.0,
+     "good_mushrooms": 6,
+     "move_share": {
+      "forward": 0.242,
+      "left": 0.508,
+      "right": 0.25,
+      "wait": 0.0
+     },
+     "move_entropy_bits": 1.491
+    }
+   },
+   "overall": {
+    "win_rate": 0.467,
+    "mean_score": 66.0,
+    "bumps_per_episode": 0.0
+   },
+   "seconds": 0.2
+  },
+  "qwen_say": {
+   "rooms": {
+    "Fruit Fork": {
+     "episodes": 12,
+     "wins": 0,
+     "win_rate": 0.0,
+     "mean_score": -50.0,
+     "mean_moves": 30.0,
+     "bumps_per_episode": 24.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 1.0,
+      "left": 0.0,
+      "right": 0.0,
+      "wait": 0.0
+     },
+     "move_entropy_bits": -0.0
+    },
+    "Glass Gap": {
+     "episodes": 12,
+     "wins": 0,
+     "win_rate": 0.0,
+     "mean_score": -66.0,
+     "mean_moves": 40.0,
+     "bumps_per_episode": 32.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 0.975,
+      "left": 0.025,
+      "right": 0.0,
+      "wait": 0.0
+     },
+     "move_entropy_bits": 0.169
+    },
+    "Key Hunt": {
+     "episodes": 12,
+     "wins": 0,
+     "win_rate": 0.0,
+     "mean_score": -80.0,
+     "mean_moves": 45.0,
+     "bumps_per_episode": 39.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 1.0,
+      "left": 0.0,
+      "right": 0.0,
+      "wait": 0.0
+     },
+     "move_entropy_bits": -0.0
+    },
+    "U-Turn": {
+     "episodes": 12,
+     "wins": 0,
+     "win_rate": 0.0,
+     "mean_score": -37.3,
+     "mean_moves": 40.0,
+     "bumps_per_episode": 17.67,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 0.558,
+      "left": 0.008,
+      "right": 0.0,
+      "wait": 0.433
+     },
+     "move_entropy_bits": 1.05
+    },
+    "Reversal Meadow": {
+     "episodes": 12,
+     "wins": 0,
+     "win_rate": 0.0,
+     "mean_score": -112.0,
+     "mean_moves": 60.0,
+     "bumps_per_episode": 55.0,
+     "good_mushrooms": 0,
+     "move_share": {
+      "forward": 1.0,
+      "left": 0.0,
+      "right": 0.0,
+      "wait": 0.0
+     },
+     "move_entropy_bits": -0.0
+    }
+   },
+   "overall": {
+    "win_rate": 0.0,
+    "mean_score": -69.1,
+    "bumps_per_episode": 33.53
+   },
+   "seconds": 63.3
+  },
+  "qwen_say_centered": {
+   "rooms": {
+    "Fruit Fork": {
+     "episodes": 12,
+     "wins": 0,
+     "win_rate": 0.0,
+     "mean_score": 0.0,
+     "mean_moves": 30.0,
+     "bumps_per_episode": 0.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 0.0,
+      "left": 0.0,
+      "right": 0.0,
+      "wait": 1.0
+     },
+     "move_entropy_bits": -0.0
+    },
+    "Glass Gap": {
+     "episodes": 12,
+     "wins": 0,
+     "win_rate": 0.0,
+     "mean_score": -2.0,
+     "mean_moves": 40.0,
+     "bumps_per_episode": 1.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 0.1,
+      "left": 0.9,
+      "right": 0.0,
+      "wait": 0.0
+     },
+     "move_entropy_bits": 0.469
+    },
+    "Key Hunt": {
+     "episodes": 12,
+     "wins": 0,
+     "win_rate": 0.0,
+     "mean_score": 0.0,
+     "mean_moves": 45.0,
+     "bumps_per_episode": 0.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 0.093,
+      "left": 0.815,
+      "right": 0.0,
+      "wait": 0.093
+     },
+     "move_entropy_bits": 0.876
+    },
+    "U-Turn": {
+     "episodes": 12,
+     "wins": 0,
+     "win_rate": 0.0,
+     "mean_score": 0.0,
+     "mean_moves": 40.0,
+     "bumps_per_episode": 0.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 0.0,
+      "left": 0.0,
+      "right": 0.333,
+      "wait": 0.667
+     },
+     "move_entropy_bits": 0.918
+    },
+    "Reversal Meadow": {
+     "episodes": 12,
+     "wins": 0,
+     "win_rate": 0.0,
+     "mean_score": 0.0,
+     "mean_moves": 60.0,
+     "bumps_per_episode": 0.0,
+     "good_mushrooms": 0,
+     "move_share": {
+      "forward": 0.0,
+      "left": 0.0,
+      "right": 0.0,
+      "wait": 1.0
+     },
+     "move_entropy_bits": -0.0
+    }
+   },
+   "overall": {
+    "win_rate": 0.0,
+    "mean_score": -0.4,
+    "bumps_per_episode": 0.2
+   },
+   "seconds": 65.0
+  },
+  "qwen_imagine": {
+   "rooms": {
+    "Fruit Fork": {
+     "episodes": 12,
+     "wins": 0,
+     "win_rate": 0.0,
+     "mean_score": -50.0,
+     "mean_moves": 30.0,
+     "bumps_per_episode": 24.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 1.0,
+      "left": 0.0,
+      "right": 0.0,
+      "wait": 0.0
+     },
+     "move_entropy_bits": -0.0
+    },
+    "Glass Gap": {
+     "episodes": 12,
+     "wins": 0,
+     "win_rate": 0.0,
+     "mean_score": -74.0,
+     "mean_moves": 40.0,
+     "bumps_per_episode": 36.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 1.0,
+      "left": 0.0,
+      "right": 0.0,
+      "wait": 0.0
+     },
+     "move_entropy_bits": -0.0
+    },
+    "Key Hunt": {
+     "episodes": 12,
+     "wins": 0,
+     "win_rate": 0.0,
+     "mean_score": -80.0,
+     "mean_moves": 45.0,
+     "bumps_per_episode": 39.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 1.0,
+      "left": 0.0,
+      "right": 0.0,
+      "wait": 0.0
+     },
+     "move_entropy_bits": -0.0
+    },
+    "U-Turn": {
+     "episodes": 12,
+     "wins": 0,
+     "win_rate": 0.0,
+     "mean_score": -74.0,
+     "mean_moves": 40.0,
+     "bumps_per_episode": 36.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 1.0,
+      "left": 0.0,
+      "right": 0.0,
+      "wait": 0.0
+     },
+     "move_entropy_bits": -0.0
+    },
+    "Reversal Meadow": {
+     "episodes": 12,
+     "wins": 0,
+     "win_rate": 0.0,
+     "mean_score": -112.0,
+     "mean_moves": 60.0,
+     "bumps_per_episode": 55.0,
+     "good_mushrooms": 0,
+     "move_share": {
+      "forward": 1.0,
+      "left": 0.0,
+      "right": 0.0,
+      "wait": 0.0
+     },
+     "move_entropy_bits": -0.0
+    }
+   },
+   "overall": {
+    "win_rate": 0.0,
+    "mean_score": -78.0,
+    "bumps_per_episode": 38.0
+   },
+   "seconds": 269.6
+  },
+  "qwen_relay_off": {
+   "rooms": {
+    "Fruit Fork": {
+     "episodes": 12,
+     "wins": 0,
+     "win_rate": 0.0,
+     "mean_score": -50.0,
+     "mean_moves": 30.0,
+     "bumps_per_episode": 24.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 1.0,
+      "left": 0.0,
+      "right": 0.0,
+      "wait": 0.0
+     },
+     "move_entropy_bits": -0.0
+    },
+    "Glass Gap": {
+     "episodes": 12,
+     "wins": 0,
+     "win_rate": 0.0,
+     "mean_score": -74.0,
+     "mean_moves": 40.0,
+     "bumps_per_episode": 36.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 1.0,
+      "left": 0.0,
+      "right": 0.0,
+      "wait": 0.0
+     },
+     "move_entropy_bits": -0.0
+    },
+    "Key Hunt": {
+     "episodes": 12,
+     "wins": 0,
+     "win_rate": 0.0,
+     "mean_score": -80.0,
+     "mean_moves": 45.0,
+     "bumps_per_episode": 39.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 1.0,
+      "left": 0.0,
+      "right": 0.0,
+      "wait": 0.0
+     },
+     "move_entropy_bits": -0.0
+    },
+    "U-Turn": {
+     "episodes": 12,
+     "wins": 0,
+     "win_rate": 0.0,
+     "mean_score": -74.0,
+     "mean_moves": 40.0,
+     "bumps_per_episode": 36.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 1.0,
+      "left": 0.0,
+      "right": 0.0,
+      "wait": 0.0
+     },
+     "move_entropy_bits": -0.0
+    },
+    "Reversal Meadow": {
+     "episodes": 12,
+     "wins": 0,
+     "win_rate": 0.0,
+     "mean_score": -112.0,
+     "mean_moves": 60.0,
+     "bumps_per_episode": 55.0,
+     "good_mushrooms": 0,
+     "move_share": {
+      "forward": 1.0,
+      "left": 0.0,
+      "right": 0.0,
+      "wait": 0.0
+     },
+     "move_entropy_bits": -0.0
+    }
+   },
+   "overall": {
+    "win_rate": 0.0,
+    "mean_score": -78.0,
+    "bumps_per_episode": 38.0
+   },
+   "seconds": 267.6
+  },
+  "qwen_probe_L6": {
+   "rooms": {
+    "Fruit Fork": {
+     "episodes": 12,
+     "wins": 0,
+     "win_rate": 0.0,
+     "mean_score": 0.0,
+     "mean_moves": 30.0,
+     "bumps_per_episode": 0.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 0.297,
+      "left": 0.703,
+      "right": 0.0,
+      "wait": 0.0
+     },
+     "move_entropy_bits": 0.878
+    },
+    "Glass Gap": {
+     "episodes": 12,
+     "wins": 2,
+     "win_rate": 0.167,
+     "mean_score": 19.0,
+     "mean_moves": 38.8,
+     "bumps_per_episode": 0.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 0.253,
+      "left": 0.365,
+      "right": 0.382,
+      "wait": 0.0
+     },
+     "move_entropy_bits": 1.563
+    },
+    "Key Hunt": {
+     "episodes": 12,
+     "wins": 0,
+     "win_rate": 0.0,
+     "mean_score": 0.0,
+     "mean_moves": 45.0,
+     "bumps_per_episode": 0.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 0.067,
+      "left": 0.659,
+      "right": 0.274,
+      "wait": 0.0
+     },
+     "move_entropy_bits": 1.169
+    },
+    "U-Turn": {
+     "episodes": 12,
+     "wins": 0,
+     "win_rate": 0.0,
+     "mean_score": 0.0,
+     "mean_moves": 40.0,
+     "bumps_per_episode": 0.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 0.025,
+      "left": 0.494,
+      "right": 0.481,
+      "wait": 0.0
+     },
+     "move_entropy_bits": 1.144
+    },
+    "Reversal Meadow": {
+     "episodes": 12,
+     "wins": 12,
+     "win_rate": 1.0,
+     "mean_score": 57.1,
+     "mean_moves": 60.0,
+     "bumps_per_episode": 1.67,
+     "good_mushrooms": 47,
+     "move_share": {
+      "forward": 0.86,
+      "left": 0.108,
+      "right": 0.032,
+      "wait": 0.0
+     },
+     "move_entropy_bits": 0.694
+    }
+   },
+   "overall": {
+    "win_rate": 0.233,
+    "mean_score": 15.2,
+    "bumps_per_episode": 0.33
+   },
+   "seconds": 65.0
+  },
+  "qwen_probe_L10": {
+   "rooms": {
+    "Fruit Fork": {
+     "episodes": 12,
+     "wins": 12,
+     "win_rate": 1.0,
+     "mean_score": 142.0,
+     "mean_moves": 9.0,
+     "bumps_per_episode": 0.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 0.889,
+      "left": 0.065,
+      "right": 0.046,
+      "wait": 0.0
+     },
+     "move_entropy_bits": 0.612
+    },
+    "Glass Gap": {
+     "episodes": 12,
+     "wins": 0,
+     "win_rate": 0.0,
+     "mean_score": 0.0,
+     "mean_moves": 40.0,
+     "bumps_per_episode": 0.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 0.067,
+      "left": 0.633,
+      "right": 0.3,
+      "wait": 0.0
+     },
+     "move_entropy_bits": 1.199
+    },
+    "Key Hunt": {
+     "episodes": 12,
+     "wins": 12,
+     "win_rate": 1.0,
+     "mean_score": 188.0,
+     "mean_moves": 16.0,
+     "bumps_per_episode": 0.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 0.75,
+      "left": 0.198,
+      "right": 0.052,
+      "wait": 0.0
+     },
+     "move_entropy_bits": 0.996
+    },
+    "U-Turn": {
+     "episodes": 12,
+     "wins": 0,
+     "win_rate": 0.0,
+     "mean_score": 0.0,
+     "mean_moves": 40.0,
+     "bumps_per_episode": 0.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 0.202,
+      "left": 0.36,
+      "right": 0.438,
+      "wait": 0.0
+     },
+     "move_entropy_bits": 1.519
+    },
+    "Reversal Meadow": {
+     "episodes": 12,
+     "wins": 12,
+     "win_rate": 1.0,
+     "mean_score": 30.7,
+     "mean_moves": 60.0,
+     "bumps_per_episode": 0.08,
+     "good_mushrooms": 22,
+     "move_share": {
+      "forward": 0.461,
+      "left": 0.496,
+      "right": 0.043,
+      "wait": 0.0
+     },
+     "move_entropy_bits": 1.212
+    }
+   },
+   "overall": {
+    "win_rate": 0.6,
+    "mean_score": 72.1,
+    "bumps_per_episode": 0.02
+   },
+   "seconds": 50.6
+  },
+  "qwen_probe_L14": {
+   "rooms": {
+    "Fruit Fork": {
+     "episodes": 12,
+     "wins": 12,
+     "win_rate": 1.0,
+     "mean_score": 139.7,
+     "mean_moves": 10.2,
+     "bumps_per_episode": 0.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 0.787,
+      "left": 0.115,
+      "right": 0.098,
+      "wait": 0.0
+     },
+     "move_entropy_bits": 0.96
+    },
+    "Glass Gap": {
+     "episodes": 12,
+     "wins": 0,
+     "win_rate": 0.0,
+     "mean_score": 0.0,
+     "mean_moves": 40.0,
+     "bumps_per_episode": 0.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 0.075,
+      "left": 0.5,
+      "right": 0.425,
+      "wait": 0.0
+     },
+     "move_entropy_bits": 1.305
+    },
+    "Key Hunt": {
+     "episodes": 12,
+     "wins": 12,
+     "win_rate": 1.0,
+     "mean_score": 188.0,
+     "mean_moves": 16.0,
+     "bumps_per_episode": 0.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 0.75,
+      "left": 0.198,
+      "right": 0.052,
+      "wait": 0.0
+     },
+     "move_entropy_bits": 0.996
+    },
+    "U-Turn": {
+     "episodes": 12,
+     "wins": 0,
+     "win_rate": 0.0,
+     "mean_score": 0.0,
+     "mean_moves": 40.0,
+     "bumps_per_episode": 0.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 0.092,
+      "left": 0.431,
+      "right": 0.477,
+      "wait": 0.0
+     },
+     "move_entropy_bits": 1.349
+    },
+    "Reversal Meadow": {
+     "episodes": 12,
+     "wins": 4,
+     "win_rate": 0.333,
+     "mean_score": 5.0,
+     "mean_moves": 60.0,
+     "bumps_per_episode": 0.0,
+     "good_mushrooms": 8,
+     "move_share": {
+      "forward": 0.314,
+      "left": 0.568,
+      "right": 0.118,
+      "wait": 0.0
+     },
+     "move_entropy_bits": 1.352
+    }
+   },
+   "overall": {
+    "win_rate": 0.467,
+    "mean_score": 66.5,
+    "bumps_per_episode": 0.0
+   },
+   "seconds": 52.7
+  },
+  "qwen_probe_L18": {
+   "rooms": {
+    "Fruit Fork": {
+     "episodes": 12,
+     "wins": 12,
+     "win_rate": 1.0,
+     "mean_score": 142.0,
+     "mean_moves": 9.0,
+     "bumps_per_episode": 0.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 0.889,
+      "left": 0.065,
+      "right": 0.046,
+      "wait": 0.0
+     },
+     "move_entropy_bits": 0.612
+    },
+    "Glass Gap": {
+     "episodes": 12,
+     "wins": 0,
+     "win_rate": 0.0,
+     "mean_score": -38.5,
+     "mean_moves": 40.0,
+     "bumps_per_episode": 18.67,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 0.662,
+      "left": 0.146,
+      "right": 0.192,
+      "wait": 0.0
+     },
+     "move_entropy_bits": 1.255
+    },
+    "Key Hunt": {
+     "episodes": 12,
+     "wins": 3,
+     "win_rate": 0.25,
+     "mean_score": -7.3,
+     "mean_moves": 37.8,
+     "bumps_per_episode": 28.92,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 0.969,
+      "left": 0.013,
+      "right": 0.018,
+      "wait": 0.0
+     },
+     "move_entropy_bits": 0.229
+    },
+    "U-Turn": {
+     "episodes": 12,
+     "wins": 3,
+     "win_rate": 0.25,
+     "mean_score": 33.0,
+     "mean_moves": 36.0,
+     "bumps_per_episode": 0.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 0.222,
+      "left": 0.363,
+      "right": 0.414,
+      "wait": 0.0
+     },
+     "move_entropy_bits": 1.54
+    },
+    "Reversal Meadow": {
+     "episodes": 12,
+     "wins": 3,
+     "win_rate": 0.25,
+     "mean_score": 5.0,
+     "mean_moves": 60.0,
+     "bumps_per_episode": 0.0,
+     "good_mushrooms": 6,
+     "move_share": {
+      "forward": 0.206,
+      "left": 0.725,
+      "right": 0.069,
+      "wait": 0.0
+     },
+     "move_entropy_bits": 1.073
+    }
+   },
+   "overall": {
+    "win_rate": 0.35,
+    "mean_score": 26.8,
+    "bumps_per_episode": 9.52
+   },
+   "seconds": 59.2
+  },
+  "qwen_probe_L22": {
+   "rooms": {
+    "Fruit Fork": {
+     "episodes": 12,
+     "wins": 12,
+     "win_rate": 1.0,
+     "mean_score": 142.0,
+     "mean_moves": 9.0,
+     "bumps_per_episode": 0.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 0.889,
+      "left": 0.065,
+      "right": 0.046,
+      "wait": 0.0
+     },
+     "move_entropy_bits": 0.612
+    },
+    "Glass Gap": {
+     "episodes": 12,
+     "wins": 0,
+     "win_rate": 0.0,
+     "mean_score": 0.0,
+     "mean_moves": 40.0,
+     "bumps_per_episode": 0.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 0.075,
+      "left": 0.9,
+      "right": 0.025,
+      "wait": 0.0
+     },
+     "move_entropy_bits": 0.55
+    },
+    "Key Hunt": {
+     "episodes": 12,
+     "wins": 12,
+     "win_rate": 1.0,
+     "mean_score": 179.7,
+     "mean_moves": 19.8,
+     "bumps_per_episode": 0.42,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 0.755,
+      "left": 0.224,
+      "right": 0.021,
+      "wait": 0.0
+     },
+     "move_entropy_bits": 0.906
+    },
+    "U-Turn": {
+     "episodes": 12,
+     "wins": 0,
+     "win_rate": 0.0,
+     "mean_score": 0.0,
+     "mean_moves": 40.0,
+     "bumps_per_episode": 0.0,
+     "good_mushrooms": null,
+     "move_share": {
+      "forward": 0.092,
+      "left": 0.879,
+      "right": 0.029,
+      "wait": 0.0
+     },
+     "move_entropy_bits": 0.628
+    },
+    "Reversal Meadow": {
+     "episodes": 12,
+     "wins": 0,
+     "win_rate": 0.0,
+     "mean_score": 0.0,
+     "mean_moves": 60.0,
+     "bumps_per_episode": 0.0,
+     "good_mushrooms": 0,
+     "move_share": {
+      "forward": 0.067,
+      "left": 0.906,
+      "right": 0.028,
+      "wait": 0.0
+     },
+     "move_entropy_bits": 0.534
+    }
+   },
+   "overall": {
+    "win_rate": 0.4,
+    "mean_score": 64.3,
+    "bumps_per_episode": 0.08
+   },
+   "seconds": 52.7
+  }
+ },
+ "ranking_by_mean_score": [
+  {
+   "cls": "map_reflex",
+   "win_rate": 1.0,
+   "mean_score": 148.2
+  },
+  {
+   "cls": "eyes_reflex",
+   "win_rate": 0.867,
+   "mean_score": 121.4
+  },
+  {
+   "cls": "qwen_probe_L10",
+   "win_rate": 0.6,
+   "mean_score": 72.1
+  },
+  {
+   "cls": "qwen_probe_L14",
+   "win_rate": 0.467,
+   "mean_score": 66.5
+  },
+  {
+   "cls": "text_probe",
+   "win_rate": 0.467,
+   "mean_score": 66.0
+  },
+  {
+   "cls": "qwen_probe_L22",
+   "win_rate": 0.4,
+   "mean_score": 64.3
+  },
+  {
+   "cls": "qwen_probe_L18",
+   "win_rate": 0.35,
+   "mean_score": 26.8
+  },
+  {
+   "cls": "qwen_probe_L6",
+   "win_rate": 0.233,
+   "mean_score": 15.2
+  },
+  {
+   "cls": "qwen_say_centered",
+   "win_rate": 0.0,
+   "mean_score": -0.4
+  },
+  {
+   "cls": "random",
+   "win_rate": 0.0,
+   "mean_score": -9.2
+  },
+  {
+   "cls": "qwen_say",
+   "win_rate": 0.0,
+   "mean_score": -69.1
+  },
+  {
+   "cls": "qwen_imagine",
+   "win_rate": 0.0,
+   "mean_score": -78.0
+  },
+  {
+   "cls": "qwen_relay_off",
+   "win_rate": 0.0,
+   "mean_score": -78.0
+  }
+ ],
+ "log": [
+  "Lesson 1: copying the map reflex on 60 rooms",
+  "Lesson 2: probe 14 drives (teacher share 0.5), teacher corrects",
+  "Lesson 3: probe 14 drives (teacher share 0.0), teacher corrects",
+  "Training scenes: 3922 in 216s",
+  "Exams: 60 rooms per class",
+  "map_reflex         win 1.00  score   148.2  bumps   0.0  (0.1s)",
+  "eyes_reflex        win 0.87  score   121.4  bumps   0.0  (0.0s)",
+  "random             win 0.00  score    -9.2  bumps   4.5  (0.0s)",
+  "text_probe         win 0.47  score    66.0  bumps   0.0  (0.2s)",
+  "qwen_say           win 0.00  score   -69.1  bumps  33.5  (63.3s)",
+  "qwen_say_centered  win 0.00  score    -0.4  bumps   0.2  (65.0s)",
+  "qwen_imagine       win 0.00  score   -78.0  bumps  38.0  (269.6s)",
+  "qwen_relay_off     win 0.00  score   -78.0  bumps  38.0  (267.6s)",
+  "qwen_probe_L6      win 0.23  score    15.2  bumps   0.3  (65.0s)",
+  "qwen_probe_L10     win 0.60  score    72.1  bumps   0.0  (50.6s)",
+  "qwen_probe_L14     win 0.47  score    66.5  bumps   0.0  (52.7s)",
+  "qwen_probe_L18     win 0.35  score    26.8  bumps   9.5  (59.2s)",
+  "qwen_probe_L22     win 0.40  score    64.3  bumps   0.1  (52.7s)"
+ ],
+ "total_seconds": 1182.1
+}
