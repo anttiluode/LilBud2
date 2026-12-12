@@ -162,5 +162,41 @@ class Hooks(unittest.TestCase):
             self.assertEqual(set(g.last[lane]["scores"]), set(ACTIONS))
 
 
+class SchoolTest(unittest.TestCase):
+    def test_school_with_tiny_qwen(self):
+        import torch
+        import school
+        from transformers import Qwen3Config, Qwen3ForCausalLM
+
+        torch.manual_seed(1)
+        torch.set_num_threads(1)
+        words = list(ACTIONS) + ["yes", "no"]
+
+        class Tokens:
+            eos_token_id = 0
+
+            def encode(self, text, **kw):
+                return [1 + words.index(text)] if text in words else [10 + (sum(map(ord, text)) + i) % 20 for i in range(2)]
+
+            def decode(self, ids, **kw):
+                i = int(ids[0])
+                return words[i - 1] if 1 <= i <= len(words) else "?"
+
+            def apply_chat_template(self, rows, **kw):
+                return [10 + (ord(c) % 20) for c in rows[0]["content"][-10:]] + [3]
+
+        model = Qwen3ForCausalLM(Qwen3Config(vocab_size=32, hidden_size=32, num_hidden_layers=26, num_attention_heads=16,
+                                             num_key_value_heads=4, intermediate_size=40, head_dim=2))
+        school.TRAIN_SEEDS, school.DAGGER_SEEDS, school.EVAL_SEEDS = range(2), (range(5, 6), range(6, 7)), range(9, 10)
+        s = school.School(school.Student(model, Tokens()), (6, 14), 1, [])
+        s.train()
+        acc = s.exam_accuracy()
+        self.assertIn("qwen_probe_L14", acc)
+        for name in ("qwen_say_centered", "qwen_relay_off", "qwen_probe_L6", "eyes_reflex", "text_probe"):
+            r = s.exam(name)
+            self.assertEqual(r["rooms"]["Fruit Fork"]["episodes"], 1)
+        self.assertEqual(sum(len(l.self_attn.o_proj._forward_pre_hooks) + len(l._forward_hooks) for l in model.model.layers), 0)
+
+
 if __name__ == "__main__":
     unittest.main()

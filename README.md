@@ -61,6 +61,27 @@ Every run writes `runs/<time>/steps.jsonl` (each lane's observation, scores, mov
 python3.13 lilbud2.py --headless --matches 3
 ```
 
+## School: grade every method in one go
+
+```powershell
+python3.13 school.py            # about 10-15 minutes
+python3.13 school.py --quick    # about 5 minutes
+```
+
+It writes `runs/school-<time>/school_report.json`. Every class drives the same held-out rooms (6 exam seeds, mirrored layouts), one at a time, no racing:
+
+| Class | How it chooses |
+|---|---|
+| map_reflex | Shortest route with the whole map (upper bound) |
+| eyes_reflex | Hand-written rules on the three rays only (the fair rival) |
+| random | Uniform over the four moves (floor) |
+| text_probe | Linear readout trained on the ray text as numbers, no Qwen (control) |
+| qwen_say / qwen_say_centered | Top action word, raw and minus each word's average score |
+| qwen_imagine / qwen_relay_off | Yes-minus-no per imagined move, relay heads intact / muted |
+| qwen_probe_L6 ... L22 | Linear readout trained on Qwen's block state of the scene |
+
+The probes are the only thing trained: imitation of map_reflex on separate seeds, then two DAgger rounds where the probe drives and the teacher labels the scenes it reaches. Qwen stays frozen. If `qwen_probe` does no better than `text_probe`, Qwen's reading of the scene adds nothing the plain text doesn't already give.
+
 ## Honest notes
 
 * This is a show built on research code. Rooms and seeds repeat, so a match is a demonstration, not a statistical test.
